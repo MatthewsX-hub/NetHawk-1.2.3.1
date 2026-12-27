@@ -1,0 +1,2 @@
+Timestamp,Target,Packets Sent,Packets Received,Packet Loss (%),Min Latency (ms),Avg Latency (ms),Max Latency (ms),Jitter (ms),Download (Mbps),Upload (Mbps)
+2026-12-27 16:01:45,google.com,4,4,0.0,43.0,44.25,46.0,1.299,0.01,0.01

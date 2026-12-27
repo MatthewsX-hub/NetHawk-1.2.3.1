@@ -1,0 +1,3 @@
+2026-12-27 16:01:19 [INFO] NetHawk 1.2.3.1 started
+2026-12-27 16:01:45 [INFO] Performance check google.com (2607:f8b0:4024:c0d::66): status=Reachable, loss=0.0%, avg=44.25ms, jitter=1.299ms, download=0.01 Mbps, upload=0.01 Mbps
+2026-12-27 16:05:51 [INFO] NetHawk 1.2.3.1 started
